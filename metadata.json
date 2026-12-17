@@ -1,0 +1,6 @@
+{
+  "name": "TRACEWISE AI",
+  "description": "AI-powered business decision intelligence agent that learns from previous marketing decisions and actual outcomes using persistent Hindsight memory, Groq inference, and MongoDB Atlas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
